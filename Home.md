@@ -1,6 +1,6 @@
 Welcome to the timesheets-are-hard wiki!
 
-# MVP
+## Release: MVP
 This would involve a simple web app that you just load. It would be relatively stateless (or could push the timesheet reports into indexdb)
 - [ ] Single Day view
 - [ ] Drag to create a new record. Name the record
@@ -20,5 +20,5 @@ This would involve a simple web app that you just load. It would be relatively s
 - [ ] How would mapping work?
 - [ ] Would I need to fill in data from Project works to be able to map it back?
 
-# GCal Integration
-- [ ] Ability to add time in from the google calendar
+## Release: Google Calendar Integration
+- [ ] Ability to add time from the google calendar
